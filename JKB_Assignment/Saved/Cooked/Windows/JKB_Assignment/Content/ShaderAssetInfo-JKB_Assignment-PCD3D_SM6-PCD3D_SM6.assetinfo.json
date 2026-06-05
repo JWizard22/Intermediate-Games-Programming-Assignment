@@ -92,6 +92,12 @@
 			]
 		},
 		{
+			"ShaderMapHash": "61A9B317D836BD7209F9BFCD6D250C7F3822C1EF",
+			"Assets": [
+				"/Game/Speedlines/M_PP_Speedlines"
+			]
+		},
+		{
 			"ShaderMapHash": "66BC5519B007F74D5931711055A49A70730AD178",
 			"Assets": [
 				"/Interchange/gltf/MaterialInstances/MI_Unlit_Opaque_DS"
@@ -723,6 +729,12 @@
 			"ShaderMapHash": "34AAE8B9849FE0B6AA7FFE3B4C70A890912C810C",
 			"Assets": [
 				"/Game/StarterContent/Particles/Materials/M_Heat_Distortion"
+			]
+		},
+		{
+			"ShaderMapHash": "A9CD9CBAC8656C997FB89BADCB2AAE7AF302D1F9",
+			"Assets": [
+				"/Niagara/DefaultAssets/DefaultSpriteMaterial"
 			]
 		},
 		{

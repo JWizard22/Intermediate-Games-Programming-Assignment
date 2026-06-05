@@ -148,6 +148,12 @@
 			]
 		},
 		{
+			"ShaderMapHash": "0AAE4F235AE1FBDF66E8D4BE6980BC12B0F6B3CE",
+			"Assets": [
+				"/Game/Speedlines/M_PP_Speedlines"
+			]
+		},
+		{
 			"ShaderMapHash": "A58E8B23B8EB0586E9DB0ABEA29DC2CBCDDE2BA9",
 			"Assets": [
 				"/Game/StarterContent/Materials/M_Brick_Clay_New"
@@ -434,6 +440,12 @@
 			"ShaderMapHash": "7754556757CDE3B6339979C9B23F6026BB72D09E",
 			"Assets": [
 				"/Interchange/gltf/MaterialInstances/MI_SpecularGlossiness_Opaque_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "AB221F6EFB6A82E90404FAE1F47CEE60312854E2",
+			"Assets": [
+				"/Niagara/DefaultAssets/DefaultSpriteMaterial"
 			]
 		},
 		{
